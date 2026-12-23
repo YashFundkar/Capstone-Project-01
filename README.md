@@ -31,5 +31,5 @@ Silent Soul is an animal rescue and welfare system designed to connect people wh
 3. Shubham Wagh
 4. Harsh Bhosale
 
-##Project Mentor
+-- Project Mentor 
   K. K. Bele
